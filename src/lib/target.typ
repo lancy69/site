@@ -20,7 +20,7 @@
         // reserved keyword, temporary trick
         html.elem("link", attrs: (
           rel: "preload",
-          "as": "stylesheet",
+          "as": "style",
           href: url,
           onload: "this.rel='stylesheet'",
           crossorigin: "",
