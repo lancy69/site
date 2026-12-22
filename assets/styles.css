@@ -1,0 +1,109 @@
+:root {
+	color-scheme: dark;
+	font-size: 125%;
+
+	/* Pelagia theme */
+	/* Ref: https://github.com/tinted-theming/home/blob/main/styling.md */
+	--base00: #161b20; /* Default background */
+	--base01: #1e252c; /* Status bars, line highlighting */
+	--base02: #303b46; /* Selection background */
+	--base03: #718596; /* Comments, invisibles */
+	--base04: #98abb9; /* Secondary foreground */
+	--base05: #c5d2dc; /* Default foreground */
+	--base06: #dce5eb; /* Light foreground */
+	--base07: #eff4f8; /* Lightest foreground */
+	--base08: #e98289; /* Variables, tags, deletions */
+	--base09: #f5ae79; /* Numbers, booleans, constants */
+	--base0a: #ffe59e; /* Classes, bold text */
+	--base0b: #79dcaa; /* Strings, additions */
+	--base0c: #36c692; /* Escape characters, regex */
+	--base0d: #7ab0df; /* Functions, methods */
+	--base0e: #b69adf; /* Keywords, storage modifiers */
+	--base0f: #cc9579; /* Deprecated constructs, embedded languages */
+}
+
+/* ## Typst */
+/* Fix Typst elements default behaviors. */
+
+img {
+	height: auto;
+	width: auto;
+}
+
+/* ## Layout */
+
+body {
+	background-color: var(--base00);
+	box-sizing: border-box;
+	color: var(--base05);
+	display: flex;
+	flex-direction: column;
+	font-family: ChillKai, "Kaiti SC", STKaiti, KaiTi, serif;
+	line-height: 1.5;
+	max-width: 42rem;
+	margin: 0 auto;
+	min-height: 100dvh;
+	padding: 2rem 6% 1rem;
+}
+
+header, nav, .brand {
+	display: flex;
+	align-items: center;
+}
+header {
+	justify-content: space-between;
+}
+nav {
+	gap: 1rem;
+}
+.brand {
+	font-size: 1.5rem;
+	gap: 0.5rem;
+}
+
+main {
+	margin: 2rem;
+}
+
+.post-list {
+	list-style: none;
+	padding: 0;
+}
+.post-meta {
+	display: flex;
+	gap: 1rem;
+	margin: 1rem;
+}
+.post-meta > time {
+	color: var(--base03);
+}
+.post-meta > div > p {
+	font-size: 0.875rem;
+}
+
+footer {
+	color: var(--base04);
+	font-size: 0.875rem;
+	margin-top: auto;
+}
+
+a {
+	color: var(--base0d);
+	text-decoration: none;
+}
+a:hover {
+	color: var(--base0b);
+}
+
+::search-text {
+  color: var(--base00);
+  background-color: var(--base0a);
+}
+::search-text:current {
+  background-color: var(--base09);
+}
+
+::selection {
+	background-color: var(--base02);
+	color: var(--base07);
+}
