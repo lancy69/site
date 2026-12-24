@@ -1,19 +1,41 @@
-#let page(
-  title: [Untitled],
-  author: "Lancy",
-  description: "",
-  keywords: (),
-  date: datetime(year: 2026, month: 9, day: 3),
+#import "/src/lib/snippets.typ": *
+
+#let document(
+  path,
   body,
+  metadata: (:),
 ) = {
+  let defaults = (
+    title: [],
+    author: "Lancy",
+    description: "",
+    keywords: (),
+    date: datetime(year: 2026, month: 9, day: 3),
+  )
+
+  std.document(path, body, ..override(defaults, metadata))
+}
+
+#let page(
+  body,
+  metadata: (:),
+) = {
+  let m = override((
+    title: [Untitled],
+    author: "Lancy",
+    description: "",
+    keywords: (),
+    date: datetime(year: 2026, month: 9, day: 3),
+  ), metadata)
+
   html.html(lang: "zh", {
     html.head({
       html.meta(charset: "utf-8")
       html.meta(name: "viewport", content: "width=device-width, initial-scale=1")
 
-      html.title(title)
-      html.meta(name: "author", content: author)
-      html.meta(name: "description", content: description)
+      html.title(m.title)
+      html.meta(name: "author", content: m.author)
+      html.meta(name: "description", content: m.description)
 
       // Ref: https://fonts.zeoseven.com/docs/fontsapi/use
       let preload-font-css(url) = {

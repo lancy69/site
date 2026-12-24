@@ -4,15 +4,18 @@
 #import "/src/lib/lists.typ": posts
 #let pages = ("index", "blog/index") + posts.map(p => "blog/" + p + "/index")
 
-#import "/src/lib/templates.typ": page
+#import "/src/lib/templates.typ": *
 #for p in pages {
-  document(p + ".html")[
-    #import "/src/pages/" + p + ".typ" as mod
-    #let metadata = dictionary(mod).at("metadata", default: (:))
+  import "/src/pages/" + p + ".typ" as mod
+  let m = dictionary(mod).at("metadata", default: (:))
 
+  document(
+    p + ".html",
+    metadata: m,
+  )[
     #set raw(theme: "/assets/pelagia.tmTheme")
 
-    #page(..metadata)[
+    #page(metadata: m)[
       #include "/src/pages/" + p + ".typ"
     ]
   ]
