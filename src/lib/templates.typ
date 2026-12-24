@@ -17,10 +17,9 @@
 
       // Ref: https://fonts.zeoseven.com/docs/fontsapi/use
       let preload-font-css(url) = {
-        // reserved keyword, temporary trick
         html.elem("link", attrs: (
           rel: "preload",
-          "as": "style",
+          "as": "style", // reserved keyword, temporary trick
           href: url,
           onload: "this.rel='stylesheet'",
           crossorigin: "",
@@ -30,8 +29,7 @@
         })
       }
       preload-font-css("https://fontsapi.zeoseven.com/5/main/result.css")
-      // preload-font-css("https://fontsapi.zeoseven.com/285/main/result.css")
-      // preload-font-css("https://fontsapi.zeoseven.com/442/main/result.css")
+      preload-font-css("https://fontsapi.zeoseven.com/442/main/result.css")
 
       html.link(rel: "icon", href: "/favicon.ico")
       html.link(rel: "stylesheet", href: "/styles.css")
