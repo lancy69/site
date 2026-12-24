@@ -3,7 +3,7 @@
   description: "Welcome, fellow travelers.",
 )
 
-#import "/src/lib/list.typ": posts
+#import "/src/lib/lists.typ": posts
 #html.ul(class: "post-list", {
   for p in posts {
     import "/src/pages/blog/" + p + "/index.typ": metadata
