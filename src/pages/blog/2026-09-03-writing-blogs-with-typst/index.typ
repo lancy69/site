@@ -1,11 +1,19 @@
 #let metadata = (
   title: [用 Typst 写博客],
   author: "Lancy",
-  description: "竹杖芒鞋轻胜马．",
+  description: "竹杖芒鞋轻胜马，谁怕？一蓑烟雨任平生．",
   keywords: ("typst"),
   date: datetime(year: 2026, month: 9, day: 3),
 )
 
-= 陋室銘
+= 为什么要写博客？
 
-山不在高，有仙則名。水不在深，有龍則靈。斯是陋室，惟吾德馨。苔痕上階綠，草色入簾青。談笑有鴻儒，往來無白丁。可以調素琴，閱金經。無絲竹之亂耳，無案牘之勞形。南陽諸葛廬，西蜀子雲亭。孔子云：何陋之有？
++ 同很多人一样，我有表达自己想法的欲望，偶尔闪过的一些念头，和差劲的记忆力．我需要把一些东西写下来．
+
++ 写作可以锻炼思维，而在这个信息时代，博客是一种非常好的写作方式．用屏幕和键盘写出来的东西比用纸和笔更加简洁美观，且便于分享传播．也许有一天我会再拿起纸和笔，但在那之前，总还是有东西要写的．
+
++ 互联网上从古至今一直充斥着各种各样的 #link("https://en.wikipedia.org/wiki/AI_slop")[slop]．近年来，随着 AI 的发展，人们产出 slop 的速度大大加快，如果没有与之相匹配的优质内容产出，我们将淹没在 slop 的海洋里．当然，我不敢说我写的内容有多么优质，但它一定带着我真实的人格．
+
+= 为什么要用 Typst？
+
+为什么不呢？#link("https://typst.app")[Typst] 是一门新兴的排版系统，有着#link("https://typst.app/docs/tutorial/writing-in-typst")[简洁如 Markdown 的基础语法]和#link("https://typst.app/docs/reference/scripting")[强大的脚本功能]，可编译成 PDF、HTML 等格式．其中，编译成 HTML 为实验性功能，部分支持尚未完善，然而对于本站这样极简设计、内容优先的网站来说，这部分实验性功能便足矣．得益于#link("https://github.com/typst/typst/blob/main/docs/dev/architecture.md#compilation")[增量编译]等特性，Typst 能实现毫秒级实时预览，编写体验绝佳．我认为 Typst 终有一日会#link("https://blog.github.com/news-insights/octoverse/octoverse-a-new-developer-joins-github-every-second-as-ai-leads-typescript-to-1/#the-fastest-growing-languages-by-percentage-growth")[取代 LaTeX]，引「竹杖芒鞋轻胜马」一句作题记，是以前者为我之竹杖芒鞋，而以后者为顽马也．
