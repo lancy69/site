@@ -59,12 +59,12 @@
     html.body({
       html.header({
         html.a(class: "brand", href: "/")[
-          #image("/assets/images/pelagia.png", width: 2em)
-          *Lancy*
+          #image("/assets/images/pelagia.png", width: 2em) *Lancy*
         ]
         html.nav({
+          link("/about")[About]
           link("/blog")[Blog]
-          link("/rss.xml")[RSS]
+          link("/credits")[Credits]
         })
       })
       html.main(body)
