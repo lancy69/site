@@ -2,6 +2,7 @@
   title: [麦克的贝壳],
   author: "Lancy",
   description: "麦克的贝壳和小林的贝壳不太一样．",
+  draft: true,
   keywords: ("macos", "shell"),
   date: datetime(year: 2026, month: 12, day: 17),
 )
