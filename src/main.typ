@@ -1,4 +1,6 @@
 #asset("favicon.ico", read("/assets/favicon.ico", encoding: none))
+
+#asset("reset.css", read("/assets/reset.css", encoding: none))
 #asset("styles.css", read("/assets/styles.css", encoding: none))
 
 #import "/src/lib/lists.typ": posts
