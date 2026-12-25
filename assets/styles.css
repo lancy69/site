@@ -39,6 +39,24 @@ body {
 	color: var(--base05);
 }
 
+main {
+	flex: 1;
+}
+
+a {
+	text-decoration: none;
+	color: var(--base0d);
+
+	&:hover {
+		color: var(--base0b);
+	}
+}
+
+::selection {
+	background-color: var(--base02);
+	color: var(--base07);
+}
+
 .default-header {
 	&, & > a, & > nav {
 		display: flex;
