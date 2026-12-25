@@ -68,7 +68,7 @@
         })
       })
       html.main(body)
-      html.footer[
+      html.footer(class: "default-footer")[
         #sym.copyright 2026 Lancy. All rights reserved.
 
         Handcrafted from scratch by a 2B carbon-based small model.

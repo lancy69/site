@@ -73,3 +73,8 @@ a {
 		gap: 1em;
 	}
 }
+
+.default-footer {
+	font-size: 0.875em;
+	color: var(--base04);
+}
