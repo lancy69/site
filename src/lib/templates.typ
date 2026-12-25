@@ -57,8 +57,8 @@
       html.link(rel: "stylesheet", href: "/styles.css")
     })
     html.body({
-      html.header({
-        html.a(class: "brand", href: "/")[
+      html.header(class: "default-header", {
+        html.a(href: "/")[
           #image("/assets/images/pelagia.png", width: 2em) *Lancy*
         ]
         html.nav({
