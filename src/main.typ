@@ -6,7 +6,7 @@
 #asset("images/pelagia.png", read("/assets/images/pelagia.png", encoding: none))
 
 #import "/src/lib/lists.typ": posts
-#let pages = ("index", "blog/index") + posts.map(p => "blog/" + p + "/index")
+#let pages = ("index", "about/index", "blog/index", "credits/index") + posts.map(p => "blog/" + p + "/index")
 
 #import "/src/lib/templates.typ": *
 #for p in pages {
