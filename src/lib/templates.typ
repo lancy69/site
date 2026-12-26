@@ -58,9 +58,14 @@
     })
     html.body({
       html.header(class: "default-header", {
-        html.a(href: "/")[
-          #image("/assets/images/pelagia.png", width: 2em) *Lancy*
-        ]
+        html.a(href: "/", {
+          html.img(
+            src: "/images/pelagia.png",
+            alt: "Pelagia",
+            style: "width: 2em",
+          )
+          strong[Lancy]
+        })
         html.nav({
           link("/about")[About]
           link("/blog")[Blog]

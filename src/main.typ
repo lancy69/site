@@ -3,6 +3,8 @@
 #asset("reset.css", read("/assets/reset.css", encoding: none))
 #asset("styles.css", read("/assets/styles.css", encoding: none))
 
+#asset("images/pelagia.png", read("/assets/images/pelagia.png", encoding: none))
+
 #import "/src/lib/lists.typ": posts
 #let pages = ("index", "blog/index") + posts.map(p => "blog/" + p + "/index")
 
