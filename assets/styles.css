@@ -41,6 +41,12 @@ body {
 
 main {
 	flex: 1;
+	text-align: justify;
+}
+
+h1, h2, h3, h4, h5, h6 {
+	margin-top: 1.8em;
+	margin-bottom: 0.6em;
 }
 
 a {
@@ -50,6 +56,12 @@ a {
 	&:hover {
 		color: var(--base0b);
 	}
+}
+
+code {
+	font-family: "Maple Mono NF CN", monospace;
+	font-feature-settings: "calt" 0, "cv01" 1, "cv02" 1, "cv04" 1;
+	font-size: 0.875em;
 }
 
 ::selection {
