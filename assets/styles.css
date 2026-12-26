@@ -42,11 +42,16 @@ body {
 main {
 	flex: 1;
 	text-align: justify;
+	margin: 1em;
 }
 
 h1, h2, h3, h4, h5, h6 {
 	margin-top: 1.8em;
 	margin-bottom: 0.6em;
+}
+
+p + p {
+	margin-top: 0.75em;
 }
 
 a {
@@ -89,4 +94,26 @@ code {
 .default-footer {
 	font-size: 0.875em;
 	color: var(--base04);
+}
+
+.blog-motto {
+	margin-top: 1em;
+	margin-bottom: 3em;
+}
+
+.blog-posts {
+	list-style: none;
+
+	& > li {
+		display: flex;
+		margin: 1em;
+		gap: 1em;
+	}
+	& > li > time {
+		color: var(--base03);
+	}
+	& > li > div > p {
+		margin: 0.5em 0;
+		font-size: 0.875em;
+	}
 }
