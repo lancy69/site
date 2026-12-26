@@ -46,8 +46,8 @@ main {
 }
 
 h1, h2, h3, h4, h5, h6 {
-	margin-top: 1.8em;
-	margin-bottom: 0.6em;
+	margin-top: 1.5em;
+	margin-bottom: 0.5em;
 }
 
 p + p {
@@ -67,6 +67,15 @@ code {
 	font-family: "Maple Mono NF CN", monospace;
 	font-feature-settings: "calt" 0, "cv01" 1, "cv02" 1, "cv04" 1;
 	font-size: 0.875em;
+}
+
+blockquote {
+	margin: 1em 0;
+	border-left: 0.2em solid var(--base02);
+	padding: 1em;
+
+	background-color: var(--base01);
+	color: var(--base04);
 }
 
 ::selection {
@@ -92,6 +101,8 @@ code {
 }
 
 .default-footer {
+	margin-top: 4em;
+
 	font-size: 0.875em;
 	color: var(--base04);
 }
