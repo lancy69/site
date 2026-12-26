@@ -18,7 +18,7 @@ $(POST_MANIFEST): $(BLOG_DIR) $(POST_DIRS)
 	@mv $@.tmp $@
 
 clean:
-	rm -rf dist $(MANIFEST_DIR)
+	rm -rf dist
 
 dev: $(POST_MANIFEST)
 	typst watch --features html,bundle --format bundle --root "$(CURDIR)" src/main.typ dist
