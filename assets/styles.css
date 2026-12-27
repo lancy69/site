@@ -63,6 +63,16 @@ a {
 	}
 }
 
+pre {
+	margin: 1em 0;
+	border-radius: 0.5em;
+	padding: 1em;
+
+	background-color: var(--base01);
+
+	overflow-x: auto;
+}
+
 code {
 	font-family: "Maple Mono NF CN", monospace;
 	font-feature-settings: "calt" 0, "cv01" 1, "cv02" 1, "cv04" 1;
