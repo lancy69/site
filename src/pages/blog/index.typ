@@ -1,6 +1,6 @@
 #let metadata = (
-  title: [Lancy],
-  description: "Welcome, fellow travelers.",
+  title: [Lancy - Blog],
+  author: "Lancy",
 )
 
 #html.div(class: "blog-motto")[
