@@ -20,7 +20,7 @@
 
 == 代码
 
-Typst 集成了 Rust 的 #link("https://crates.io/crates/syntect")[`syntect`] 库作为语法高亮引擎，使用 Sublime Text 格式的规则来定义语法，默认支持 #link("https://crates.io/crates/two-face")[`two-face`] 库提供的语法和主题．除了 Markdown 式的行内代码和行间代码块，Typst 还支持带高亮的行间代码块．此处以一例演示：
+Typst 集成了 Rust 的 #link("https://crates.io/crates/syntect")[`syntect`] 库作为语法高亮引擎，使用 Sublime Text 格式的规则来定义语法，默认支持 #link("https://crates.io/crates/two-face")[`two-face`] 库提供的语法和主题．除了 Markdown 式的行内代码和行间代码块，Typst 还支持带高亮的行间代码块．此处以一例演示．
 
 #link("https://en.wikipedia.org/wiki/Quine_(computing)")[Quine] 指不读取任何输入却能输出自身的程序，以逻辑学家、哲学家 #link("https://en.wikipedia.org/wiki/Willard_Van_Orman_Quine")[Willard Van Orman Quine] 命名，得名自 #link("https://en.wikipedia.org/wiki/Quine%27s_paradox")[Quine's paradox]：
 
@@ -30,7 +30,11 @@ Typst 集成了 Rust 的 #link("https://crates.io/crates/syntect")[`syntect`] �
   「前面加上自身的引文便为假命题」前面加上自身的引文便为假命题．
 ]
 
-其构造方式亦与此句有关．
+其构造方式便与此句有关．例如，已知最短的 Python (3.x) quine 是 ```py s='s=%r;print(s%%s)';print(s%s)```，和 Quine's paradox 的形式颇为相似．事实上，我们可以按照一定规律，在这段程序后面添加几乎任何内容：
+
+```py
+s='s=%r;print(s%%s)# yields falsehood when preceded by its quotation.';print(s%s)# yields falsehood when preceded by its quotation.
+```
 
 == 公式
 
