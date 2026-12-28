@@ -36,6 +36,8 @@
     "blog/" + p + "/index.html",
     metadata: m,
   )[
+    #show figure: it => html.figure(html.frame(it))
+
     #set raw(theme: "../assets/pelagia.tmTheme")
 
     #post(metadata: m)[
