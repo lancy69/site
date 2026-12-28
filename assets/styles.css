@@ -105,8 +105,28 @@ blockquote {
 		gap: 0.5em;
 		font-size: 1.5em;
 	}
+	& > a > img {
+		width: 2em;
+	}
 	& > nav {
 		gap: 1em;
+	}
+}
+
+.post-header {
+	& > a > img {
+		width: 5em;
+	}
+	& > h1 {
+		margin-top: 0;
+	}
+	& > p {
+		margin: 0 1em;
+		color: var(--base04);
+	}
+	& > time {
+		margin: 0 1em;
+		color: var(--base03);
 	}
 }
 

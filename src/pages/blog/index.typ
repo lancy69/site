@@ -14,7 +14,10 @@
   for p in posts {
     import "/src/pages/blog/" + p + "/index.typ": metadata
     html.li({
-      html.time(metadata.date.display())
+      html.time(
+        datetime: metadata.date,
+        metadata.date.display(),
+      )
       html.div({
         link("/blog/" + p, metadata.title)
         html.p(metadata.description)
