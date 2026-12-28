@@ -5,7 +5,7 @@
 #asset("reset.css", read("/assets/reset.css", encoding: none))
 #asset("styles.css", read("/assets/styles.css", encoding: none))
 
-#asset("images/pelagia.png", read("/assets/images/pelagia.png", encoding: none))
+#asset("images/pelagia.webp", read("/assets/images/pelagia.webp", encoding: none))
 
 #let pages = (
   "index",

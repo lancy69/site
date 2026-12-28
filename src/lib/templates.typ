@@ -68,7 +68,7 @@
       if m.html-body.header == none {
         html.header(class: "default-header", {
           html.a(href: "/", {
-            html.img(src: "/images/pelagia.png", alt: "Pelagia")
+            html.img(src: "/images/pelagia.webp", alt: "Pelagia")
             strong[Lancy]
           })
           html.nav({
@@ -101,7 +101,7 @@
   page(body, metadata: (
     html-body: (
       header: html.header(class: "post-header", {
-        html.a(href: "/", html.img(src: "/images/pelagia.png", alt: "Pelagia"))
+        html.a(href: "/", html.img(src: "/images/pelagia.webp", alt: "Pelagia"))
         html.h1(metadata.title)
         html.p(metadata.description)
         html.time(datetime: metadata.date, metadata.date.display())
